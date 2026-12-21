@@ -1,0 +1,359 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dr. Shalini Roy | Ph. D (Agronomy)</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<script src="https://cdnjs.cloudflarercode.min.js"></script>
+
+<style>
+body{
+font-family:Inter,sans-serif;
+}
+
+.glass{
+background:rgba(255,255,255,.9);
+backdrop-filter:blur(10px);
+border:1px solid rgba(0,0,0,.08);
+}
+
+.dark .glass{
+background:rgba(30,41,59,.85);
+border:1px solid rgba(255,255,255,.08);
+}
+
+.btn{
+transition:.25s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+.profile-ring{
+background:linear-gradient(135deg,#0284c7,#38bdf8);
+padding:4px;
+border-radius:9999px;
+display:inline-block;
+}
+</style>
+
+</head>
+
+<body class="bg-slate-100 dark:bg-slate-900 text-slate-800 dark:text-white transition">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b">
+<div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
+
+<div class="font-bold text-sky-700">
+IIT PATNA RESEARCH
+</div>
+
+<div class="flex gap-2">
+
+
+
+<button id="themeBtn"
+class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-700">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+</div>
+
+</div>
+</header>
+
+<!-- MAIN -->
+<main class="max-w-4xl mx-auto p-4">
+
+<!-- PROFILE -->
+<section class="text-center py-10">
+ <section class="text-center py-10">
+
+<div style="
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+">
+  <img
+    src="profile.jpg"
+    alt="Profile"
+    style="
+      width:300px;
+      height:300px;
+      object-fit:cover;
+      border:5px solid red;
+      border-radius:50%;
+"
+>
+</div>
+
+
+
+<div class="mt-6">
+
+<div class="inline-block px-4 py-1 rounded-full bg-sky-100 text-sky-700 text-sm font-semibold">
+Postdoctoral Researcher
+</div>
+
+<h1 class="text-4xl font-extrabold mt-4">
+Dr. Shalini Roy, Ph.D.
+</h1>
+
+<p class="text-xl mt-2">
+Research Associate-II
+</p>
+
+<p class="text-slate-500 mt-2">
+Bio-Microfluidics Lab • Indian Institute of Technology Patna
+</p>
+
+</div>
+
+</section>
+
+<!-- BUTTONS -->
+
+<section class="grid md:grid-cols-2 gap-4">
+
+<a href="https://iitp.ac.in/~araj/"
+target="_blank"
+class="glass btn p-4 rounded-xl flex items-center gap-4">
+
+<div class="text-3xl">🔬</div>
+
+<div>
+<div class="font-bold">Bio-Microfluidics Lab</div>
+<div class="text-sm text-slate-500">
+Research Group
+</div>
+</div>
+
+</a>
+
+<a href="https://scholar.google.com/citations?user=rMrmTykAAAAJ&hl=en"
+target="_blank"
+class="glass btn p-4 rounded-xl flex items-center gap-4">
+
+<div class="text-3xl">🎓</div>
+
+<div>
+<div class="font-bold">Google Scholar</div>
+<div class="text-sm text-slate-500">
+Publications & Citations
+</div>
+</div>
+
+</a>
+
+<a href="https://www.linkedin.com/in/rohit-1206a4a3/"
+target="_blank"
+class="glass btn p-4 rounded-xl flex items-center gap-4">
+
+<div class="text-3xl">💼</div>
+
+<div>
+<div class="font-bold">LinkedIn</div>
+<div class="text-sm text-slate-500">
+Professional Network
+</div>
+</div>
+
+</a>
+
+<a href="https://orcid.org/0009-0003-5177-3505"
+target="_blank"
+class="glass btn p-4 rounded-xl flex items-center gap-4">
+
+<div class="text-3xl">🆔</div>
+ 
+ <div>
+<div class="font-bold">Orcid</div>
+</div>
+
+
+
+</a>
+
+<a href="mailto:rohit_2221me06@iitp.ac.in"
+class="glass btn p-4 rounded-xl flex items-center gap-4 md:col-span-2">
+
+<div class="text-3xl">✉️</div>
+
+<div>
+<div class="font-bold">Email</div>
+<div class="text-sm text-slate-500">
+rohit_2221me06@iitp.ac.in
+</div>
+</div>
+
+</a>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="glass rounded-2xl p-6 mt-8">
+
+<h2 class="text-2xl font-bold mb-4">
+About
+</h2>
+
+<p class="leading-relaxed">
+Dr. Rohit is a Research Associate-II at the Bio-Microfluidics Laboratory,
+Indian Institute of Technology Patna. His research focuses on
+microfluidics, bio-MEMS, lab-on-a-chip systems, droplet mechanics,
+point-of-care diagnostics, biosensors, soft materials, and biomedical
+engineering applications.
+</p>
+
+</section>
+
+<!-- RESEARCH -->
+
+<section class="glass rounded-2xl p-6 mt-8">
+
+<h2 class="text-2xl font-bold mb-4">
+Research Interests
+</h2>
+
+<div class="grid md:grid-cols-2 gap-3">
+
+<div class="bg-slate-100 dark:bg-slate-800 p-3 rounded-lg">
+Microfluidics
+</div>
+
+<div class="bg-slate-100 dark:bg-slate-800 p-3 rounded-lg">
+Bio-MEMS
+</div>
+
+<div class="bg-slate-100 dark:bg-slate-800 p-3 rounded-lg">
+Lab-on-a-Chip Systems
+</div>
+
+<div class="bg-slate-100 dark:bg-slate-800 p-3 rounded-lg">
+Point-of-Care Diagnostics
+</div>
+
+<div class="bg-slate-100 dark:bg-slate-800 p-3 rounded-lg">
+Droplet Mechanics
+</div>
+
+<div class="bg-slate-100 dark:bg-slate-800 p-3 rounded-lg">
+Biomedical Devices
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- QR MODAL -->
+
+<div id="qrModal"
+class="hidden fixed inset-0 bg-black/60 flex justify-center items-center z-50">
+
+<div class="bg-white dark:bg-slate-800 p-6 rounded-xl w-80">
+
+<div class="flex justify-between mb-4">
+
+<h3 class="font-bold">
+QR Code
+</h3>
+
+<button onclick="closeQR()">
+✕
+</button>
+
+</div>
+
+<input
+id="qrInput"
+type="text"
+value=""
+placeholder="Paste website URL"
+class="w-full border rounded p-2 text-black">
+
+<div id="qrcode"
+class="flex justify-center mt-4">
+</div>
+
+<button
+onclick="generateQR()"
+class="mt-4 w-full bg-sky-600 text-white py-2 rounded">
+
+Generate QR
+
+</button>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer class="text-center py-8 text-slate-500">
+
+© <span id="year"></span> Dr. Rohit • IIT Patna
+
+</footer>
+
+<script>
+
+document.getElementById("year").innerText =
+new Date().getFullYear();
+
+const themeBtn =
+document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click",()=>{
+
+document.documentElement.classList.toggle("dark");
+
+});
+
+function openQR(){
+document.getElementById("qrModal").classList.remove("hidden");
+}
+
+function closeQR(){
+document.getElementById("qrModal").classList.add("hidden");
+}
+
+function generateQR(){
+
+let url =
+document.getElementById("qrInput").value.trim();
+
+if(url===""){
+url = window.location.href;
+}
+
+document.getElementById("qrcode").innerHTML="";
+
+new QRCode(document.getElementById("qrcode"),{
+text:url,
+width:200,
+height:200
+});
+
+}
+
+</script>
+
+</body>
+</html>
